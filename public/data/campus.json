@@ -1,0 +1,1258 @@
+{
+  "source": "https://www.openstreetmap.org/api/0.6/map?bbox=10.1945,36.8405,10.2010,36.8450",
+  "license": "ODbL-1.0",
+  "retrieved": "2026-12-06",
+  "bounds": [
+    [
+      36.8406,
+      10.1939
+    ],
+    [
+      36.8452,
+      10.1985
+    ]
+  ],
+  "places": [
+    {
+      "id": "10867400695",
+      "name": "Amphi EY",
+      "lat": 36.8438411,
+      "lon": 10.1967415,
+      "category": "Études",
+      "source": "https://www.openstreetmap.org/node/10867400695"
+    },
+    {
+      "id": "10867400699",
+      "name": "Amphis A8-A1",
+      "lat": 36.8435418,
+      "lon": 10.196896,
+      "category": "Études",
+      "source": "https://www.openstreetmap.org/node/10867400699"
+    },
+    {
+      "id": "10867400692",
+      "name": "Atelier et Laboratoires de Thermique",
+      "lat": 36.8437801,
+      "lon": 10.1964358,
+      "category": "Études",
+      "source": "https://www.openstreetmap.org/node/10867400692"
+    },
+    {
+      "id": "10867400678",
+      "name": "Ateliers Techno-Mecanique",
+      "lat": 36.8443478,
+      "lon": 10.196109,
+      "category": "Études",
+      "source": "https://www.openstreetmap.org/node/10867400678"
+    },
+    {
+      "id": "10867400683",
+      "name": "Ateliers de Maintenance",
+      "lat": 36.8440382,
+      "lon": 10.196241,
+      "category": "Études",
+      "source": "https://www.openstreetmap.org/node/10867400683"
+    },
+    {
+      "id": "10867400673",
+      "name": "Ateliers et Laboratoires de Mecanique",
+      "lat": 36.8445866,
+      "lon": 10.195948,
+      "category": "Études",
+      "source": "https://www.openstreetmap.org/node/10867400673"
+    },
+    {
+      "id": "10822372127",
+      "name": "Court de Tennis",
+      "lat": 36.8410137,
+      "lon": 10.196219,
+      "category": "Vie étudiante",
+      "source": "https://www.openstreetmap.org/node/10822372127"
+    },
+    {
+      "id": "10867400670",
+      "name": "Departement Genie Informatique et Mathematiques",
+      "lat": 36.8423414,
+      "lon": 10.1973266,
+      "category": "Études",
+      "source": "https://www.openstreetmap.org/node/10867400670"
+    },
+    {
+      "id": "10867400660",
+      "name": "Departement de Biologie et Chimie",
+      "lat": 36.842092,
+      "lon": 10.1975002,
+      "category": "Études",
+      "source": "https://www.openstreetmap.org/node/10867400660"
+    },
+    {
+      "id": "10867400671",
+      "name": "EEA",
+      "lat": 36.8432809,
+      "lon": 10.19675,
+      "category": "Études",
+      "source": "https://www.openstreetmap.org/node/10867400671"
+    },
+    {
+      "id": "10822372134",
+      "name": "Entrée Salles Chimie et Biologie",
+      "lat": 36.8416739,
+      "lon": 10.1979279,
+      "category": "Études",
+      "source": "https://www.openstreetmap.org/node/10822372134"
+    },
+    {
+      "id": "10867400659",
+      "name": "Hall Chimie",
+      "lat": 36.8418376,
+      "lon": 10.197662,
+      "category": "Études",
+      "source": "https://www.openstreetmap.org/node/10867400659"
+    },
+    {
+      "id": "10867400665",
+      "name": "Laboratoires de Biologie",
+      "lat": 36.8421948,
+      "lon": 10.1978344,
+      "category": "Études",
+      "source": "https://www.openstreetmap.org/node/10867400665"
+    },
+    {
+      "id": "10867400680",
+      "name": "Laboratoires de Biologie",
+      "lat": 36.8444249,
+      "lon": 10.1963979,
+      "category": "Études",
+      "source": "https://www.openstreetmap.org/node/10867400680"
+    },
+    {
+      "id": "10867400696",
+      "name": "Laboratoires de Electrothechnique",
+      "lat": 36.8435409,
+      "lon": 10.1966094,
+      "category": "Études",
+      "source": "https://www.openstreetmap.org/node/10867400696"
+    },
+    {
+      "id": "10822372125",
+      "name": "Terrain de Basket",
+      "lat": 36.8415334,
+      "lon": 10.1958799,
+      "category": "Vie étudiante",
+      "source": "https://www.openstreetmap.org/node/10822372125"
+    },
+    {
+      "id": "10822372128",
+      "name": "Terrain à Usage Multiples",
+      "lat": 36.8414424,
+      "lon": 10.1964656,
+      "category": "Vie étudiante",
+      "source": "https://www.openstreetmap.org/node/10822372128"
+    },
+    {
+      "id": "10822372124",
+      "name": "terrain de VolleyBall",
+      "lat": 36.8418405,
+      "lon": 10.195693,
+      "category": "Vie étudiante",
+      "source": "https://www.openstreetmap.org/node/10822372124"
+    },
+    {
+      "id": "10822372111",
+      "name": "Jardin de L'INSAT",
+      "lat": 36.842655,
+      "lon": 10.1967518,
+      "category": "Espaces verts",
+      "source": "https://www.openstreetmap.org/node/10822372111"
+    },
+    {
+      "id": "10822372113",
+      "name": "Zone Verte",
+      "lat": 36.8423579,
+      "lon": 10.1964649,
+      "category": "Espaces verts",
+      "source": "https://www.openstreetmap.org/node/10822372113"
+    },
+    {
+      "id": "10822372114",
+      "name": "Zone Verte",
+      "lat": 36.8419921,
+      "lon": 10.1968685,
+      "category": "Espaces verts",
+      "source": "https://www.openstreetmap.org/node/10822372114"
+    },
+    {
+      "id": "10822372115",
+      "name": "Zone Verte",
+      "lat": 36.8435091,
+      "lon": 10.1954835,
+      "category": "Espaces verts",
+      "source": "https://www.openstreetmap.org/node/10822372115"
+    },
+    {
+      "id": "10822372119",
+      "name": "Zone Verte",
+      "lat": 36.8420894,
+      "lon": 10.1960241,
+      "category": "Espaces verts",
+      "source": "https://www.openstreetmap.org/node/10822372119"
+    },
+    {
+      "id": "10822372147",
+      "name": "Zone Verte",
+      "lat": 36.8443913,
+      "lon": 10.1959576,
+      "category": "Espaces verts",
+      "source": "https://www.openstreetmap.org/node/10822372147"
+    },
+    {
+      "id": "10822372148",
+      "name": "Zone Verte",
+      "lat": 36.844136,
+      "lon": 10.1961183,
+      "category": "Espaces verts",
+      "source": "https://www.openstreetmap.org/node/10822372148"
+    },
+    {
+      "id": "10822372149",
+      "name": "Zone Verte",
+      "lat": 36.8438884,
+      "lon": 10.1962958,
+      "category": "Espaces verts",
+      "source": "https://www.openstreetmap.org/node/10822372149"
+    },
+    {
+      "id": "10822372150",
+      "name": "Zone Verte",
+      "lat": 36.8436275,
+      "lon": 10.196457,
+      "category": "Espaces verts",
+      "source": "https://www.openstreetmap.org/node/10822372150"
+    },
+    {
+      "id": "10822372151",
+      "name": "Zone Verte",
+      "lat": 36.8433707,
+      "lon": 10.1966253,
+      "category": "Espaces verts",
+      "source": "https://www.openstreetmap.org/node/10822372151"
+    },
+    {
+      "id": "10822372112",
+      "name": "Administration de L'INSAT",
+      "lat": 36.8423904,
+      "lon": 10.1968604,
+      "category": "Services",
+      "source": "https://www.openstreetmap.org/node/10822372112"
+    },
+    {
+      "id": "10822372109",
+      "name": "INSAT · Campus",
+      "lat": 36.84297,
+      "lon": 10.1975727,
+      "category": "Services",
+      "source": "https://www.openstreetmap.org/node/10822372109"
+    },
+    {
+      "id": "10867400682",
+      "name": "Infirmerie",
+      "lat": 36.8446691,
+      "lon": 10.1962544,
+      "category": "Services",
+      "source": "https://www.openstreetmap.org/node/10867400682"
+    },
+    {
+      "id": "10867400681",
+      "name": "Toilettes",
+      "lat": 36.8445411,
+      "lon": 10.1963348,
+      "category": "Services",
+      "source": "https://www.openstreetmap.org/node/10867400681"
+    },
+    {
+      "id": "10867400690",
+      "name": "Aerobotix Club",
+      "lat": 36.8441771,
+      "lon": 10.1964739,
+      "category": "Vie étudiante",
+      "source": "https://www.openstreetmap.org/node/10867400690"
+    },
+    {
+      "id": "10822372116",
+      "name": "Buvette",
+      "lat": 36.8425875,
+      "lon": 10.1962088,
+      "category": "Vie étudiante",
+      "source": "https://www.openstreetmap.org/node/10822372116"
+    },
+    {
+      "id": "10822372120",
+      "name": "Club de Sport",
+      "lat": 36.8411607,
+      "lon": 10.1966594,
+      "category": "Vie étudiante",
+      "source": "https://www.openstreetmap.org/node/10822372120"
+    },
+    {
+      "id": "10822372141",
+      "name": "HALL de L'INSAT",
+      "lat": 36.8427489,
+      "lon": 10.1970528,
+      "category": "Vie étudiante",
+      "source": "https://www.openstreetmap.org/node/10822372141"
+    },
+    {
+      "id": "10867400691",
+      "name": "IEEE",
+      "lat": 36.8440122,
+      "lon": 10.1966374,
+      "category": "Vie étudiante",
+      "source": "https://www.openstreetmap.org/node/10867400691"
+    },
+    {
+      "id": "10822372117",
+      "name": "Restaurant Universitaire",
+      "lat": 36.8428288,
+      "lon": 10.196016,
+      "category": "Vie étudiante",
+      "source": "https://www.openstreetmap.org/node/10822372117"
+    },
+    {
+      "id": "10822372145",
+      "name": "Toit",
+      "lat": 36.8429146,
+      "lon": 10.1967874,
+      "category": "Vie étudiante",
+      "source": "https://www.openstreetmap.org/node/10822372145"
+    }
+  ],
+  "geometry": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "kind": "campus",
+          "source": "https://www.openstreetmap.org/way/105588055"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                10.196249,
+                36.8407361
+              ],
+              [
+                10.198348,
+                36.8416226
+              ],
+              [
+                10.1983218,
+                36.8417294
+              ],
+              [
+                10.1983456,
+                36.8418209
+              ],
+              [
+                10.1983575,
+                36.8419048
+              ],
+              [
+                10.1967131,
+                36.8445129
+              ],
+              [
+                10.1964516,
+                36.8449469
+              ],
+              [
+                10.196346,
+                36.8450952
+              ],
+              [
+                10.1947002,
+                36.8443963
+              ],
+              [
+                10.1940307,
+                36.8441121
+              ],
+              [
+                10.1949867,
+                36.8426416
+              ],
+              [
+                10.1954533,
+                36.841924
+              ],
+              [
+                10.1955415,
+                36.8417884
+              ],
+              [
+                10.196249,
+                36.8407361
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "kind": "building",
+          "source": "https://www.openstreetmap.org/way/522427254"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                10.1977257,
+                36.84454
+              ],
+              [
+                10.1974002,
+                36.8444142
+              ],
+              [
+                10.1976359,
+                36.844031
+              ],
+              [
+                10.1977893,
+                36.8440849
+              ],
+              [
+                10.1976359,
+                36.8443603
+              ],
+              [
+                10.1977968,
+                36.8444232
+              ],
+              [
+                10.1977257,
+                36.84454
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "kind": "building",
+          "source": "https://www.openstreetmap.org/way/1163671310"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                10.1956131,
+                36.842949
+              ],
+              [
+                10.1959543,
+                36.84308
+              ],
+              [
+                10.1961931,
+                36.8426921
+              ],
+              [
+                10.19604,
+                36.8426257
+              ],
+              [
+                10.1961311,
+                36.8424712
+              ],
+              [
+                10.1959453,
+                36.8424034
+              ],
+              [
+                10.1958523,
+                36.8425448
+              ],
+              [
+                10.1956131,
+                36.842949
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "kind": "building",
+          "source": "https://www.openstreetmap.org/way/1163671311"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                10.19604,
+                36.8426257
+              ],
+              [
+                10.1961931,
+                36.8426921
+              ],
+              [
+                10.1962651,
+                36.84269
+              ],
+              [
+                10.1963427,
+                36.8425648
+              ],
+              [
+                10.1961311,
+                36.8424712
+              ],
+              [
+                10.19604,
+                36.8426257
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "kind": "building",
+          "source": "https://www.openstreetmap.org/way/1163671314"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                10.1970407,
+                36.8425745
+              ],
+              [
+                10.1970025,
+                36.8425782
+              ],
+              [
+                10.1969663,
+                36.842566
+              ],
+              [
+                10.196932,
+                36.8425645
+              ],
+              [
+                10.1968955,
+                36.8425342
+              ],
+              [
+                10.1966429,
+                36.8423247
+              ],
+              [
+                10.1964563,
+                36.8421301
+              ],
+              [
+                10.196334,
+                36.8419835
+              ],
+              [
+                10.1962829,
+                36.841987
+              ],
+              [
+                10.1962217,
+                36.8419715
+              ],
+              [
+                10.1961725,
+                36.8419384
+              ],
+              [
+                10.1961429,
+                36.8418927
+              ],
+              [
+                10.1961374,
+                36.8418414
+              ],
+              [
+                10.1961523,
+                36.8418037
+              ],
+              [
+                10.1961568,
+                36.8417924
+              ],
+              [
+                10.1961982,
+                36.841753
+              ],
+              [
+                10.1962687,
+                36.8418232
+              ],
+              [
+                10.1963183,
+                36.8418003
+              ],
+              [
+                10.196345,
+                36.8418049
+              ],
+              [
+                10.1963812,
+                36.8417881
+              ],
+              [
+                10.1964987,
+                36.8419041
+              ],
+              [
+                10.1965967,
+                36.8419968
+              ],
+              [
+                10.1967662,
+                36.8421572
+              ],
+              [
+                10.1969861,
+                36.8423996
+              ],
+              [
+                10.1970692,
+                36.8424913
+              ],
+              [
+                10.197033,
+                36.8425096
+              ],
+              [
+                10.1970579,
+                36.8425214
+              ],
+              [
+                10.1970565,
+                36.8425509
+              ],
+              [
+                10.1970407,
+                36.8425745
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "kind": "building",
+          "source": "https://www.openstreetmap.org/way/1163671326"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                10.1967483,
+                36.843073
+              ],
+              [
+                10.196589,
+                36.8430082
+              ],
+              [
+                10.1965832,
+                36.842929
+              ],
+              [
+                10.1966461,
+                36.842807
+              ],
+              [
+                10.1967671,
+                36.842743
+              ],
+              [
+                10.1969043,
+                36.8427969
+              ],
+              [
+                10.1969342,
+                36.8429006
+              ],
+              [
+                10.1968979,
+                36.8429786
+              ],
+              [
+                10.1968412,
+                36.8430461
+              ],
+              [
+                10.1967483,
+                36.843073
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "kind": "building",
+          "source": "https://www.openstreetmap.org/way/1168534715"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                10.1974919,
+                36.8418195
+              ],
+              [
+                10.1976839,
+                36.8418981
+              ],
+              [
+                10.1977563,
+                36.8417886
+              ],
+              [
+                10.1975624,
+                36.8417092
+              ],
+              [
+                10.1974919,
+                36.8418195
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "kind": "building",
+          "source": "https://www.openstreetmap.org/way/1168534716"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                10.1972248,
+                36.8420373
+              ],
+              [
+                10.1975256,
+                36.8421606
+              ],
+              [
+                10.1975872,
+                36.8420494
+              ],
+              [
+                10.197294,
+                36.8419292
+              ],
+              [
+                10.1972248,
+                36.8420373
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "kind": "building",
+          "source": "https://www.openstreetmap.org/way/1168534718"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                10.1975979,
+                36.8424796
+              ],
+              [
+                10.1976722,
+                36.8425129
+              ],
+              [
+                10.1977691,
+                36.842359
+              ],
+              [
+                10.1976939,
+                36.8423319
+              ],
+              [
+                10.1975979,
+                36.8424796
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "kind": "building",
+          "source": "https://www.openstreetmap.org/way/1168534719"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                10.1970913,
+                36.8423158
+              ],
+              [
+                10.1973571,
+                36.8424247
+              ],
+              [
+                10.1974257,
+                36.8423168
+              ],
+              [
+                10.1971603,
+                36.842208
+              ],
+              [
+                10.1970913,
+                36.8423158
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "kind": "building",
+          "source": "https://www.openstreetmap.org/way/1168534720"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                10.1965467,
+                36.8432668
+              ],
+              [
+                10.1967715,
+                36.8433582
+              ],
+              [
+                10.1968737,
+                36.8431951
+              ],
+              [
+                10.19665,
+                36.8431041
+              ],
+              [
+                10.1965467,
+                36.8432668
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "kind": "building",
+          "source": "https://www.openstreetmap.org/way/1168534721"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                10.1956838,
+                36.844541
+              ],
+              [
+                10.1959644,
+                36.8446551
+              ],
+              [
+                10.1960583,
+                36.8444884
+              ],
+              [
+                10.1957873,
+                36.8443781
+              ],
+              [
+                10.1956838,
+                36.844541
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "kind": "building",
+          "source": "https://www.openstreetmap.org/way/1168534722"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                10.1961098,
+                36.8447142
+              ],
+              [
+                10.1962416,
+                36.8447678
+              ],
+              [
+                10.1963481,
+                36.8446001
+              ],
+              [
+                10.1962053,
+                36.8445512
+              ],
+              [
+                10.1961098,
+                36.8447142
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "kind": "building",
+          "source": "https://www.openstreetmap.org/way/1168534723"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                10.1962053,
+                36.8445512
+              ],
+              [
+                10.1963481,
+                36.8446001
+              ],
+              [
+                10.1964088,
+                36.8444965
+              ],
+              [
+                10.1962685,
+                36.8444464
+              ],
+              [
+                10.1962053,
+                36.8445512
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "kind": "building",
+          "source": "https://www.openstreetmap.org/way/1168534724"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                10.1958667,
+                36.8442845
+              ],
+              [
+                10.1961151,
+                36.8443855
+              ],
+              [
+                10.1962149,
+                36.8442242
+              ],
+              [
+                10.1959644,
+                36.8441223
+              ],
+              [
+                10.1958667,
+                36.8442845
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "kind": "building",
+          "source": "https://www.openstreetmap.org/way/1168534725"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                10.1962685,
+                36.8444464
+              ],
+              [
+                10.1964088,
+                36.8444965
+              ],
+              [
+                10.1964958,
+                36.8443706
+              ],
+              [
+                10.1963287,
+                36.8443062
+              ],
+              [
+                10.1962685,
+                36.8444464
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "kind": "building",
+          "source": "https://www.openstreetmap.org/way/1168534726"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                10.1960342,
+                36.8440164
+              ],
+              [
+                10.1962826,
+                36.8441174
+              ],
+              [
+                10.1963798,
+                36.8439783
+              ],
+              [
+                10.1961293,
+                36.8438764
+              ],
+              [
+                10.1960342,
+                36.8440164
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "kind": "building",
+          "source": "https://www.openstreetmap.org/way/1168534727"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                10.1964044,
+                36.8441869
+              ],
+              [
+                10.1965682,
+                36.8442535
+              ],
+              [
+                10.1966787,
+                36.8440795
+              ],
+              [
+                10.1965164,
+                36.8440149
+              ],
+              [
+                10.1964044,
+                36.8441869
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "kind": "building",
+          "source": "https://www.openstreetmap.org/way/1168534728"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                10.1965148,
+                36.8440147
+              ],
+              [
+                10.1966786,
+                36.8440813
+              ],
+              [
+                10.1967891,
+                36.8439073
+              ],
+              [
+                10.1966268,
+                36.8438428
+              ],
+              [
+                10.1965148,
+                36.8440147
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "kind": "building",
+          "source": "https://www.openstreetmap.org/way/1168534729"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                10.1964475,
+                36.8438715
+              ],
+              [
+                10.1965522,
+                36.8437098
+              ],
+              [
+                10.1963022,
+                36.8436081
+              ],
+              [
+                10.1961991,
+                36.8437705
+              ],
+              [
+                10.1964475,
+                36.8438715
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "kind": "building",
+          "source": "https://www.openstreetmap.org/way/1168534730"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                10.1966268,
+                36.8438428
+              ],
+              [
+                10.1967891,
+                36.8439073
+              ],
+              [
+                10.1968909,
+                36.8437454
+              ],
+              [
+                10.1967292,
+                36.8436861
+              ],
+              [
+                10.1966268,
+                36.8438428
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "kind": "building",
+          "source": "https://www.openstreetmap.org/way/1168534732"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                10.1967292,
+                36.8436861
+              ],
+              [
+                10.1968909,
+                36.8437454
+              ],
+              [
+                10.1971763,
+                36.843296
+              ],
+              [
+                10.1970181,
+                36.8432362
+              ],
+              [
+                10.1967292,
+                36.8436861
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

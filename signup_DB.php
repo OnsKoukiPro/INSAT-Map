@@ -55,7 +55,7 @@ if(isset($_POST['email']) || isset($_SESSION['verifcode'])){ //
     $smtp_server = 'smtp.gmail.com';
     $smtp_port = 587;
     $smtp_username = 'mapyw23@gmail.com';
-    $smtp_password = 'wpgbezxhgnfavugq';
+    $smtp_password = getenv('SMTP_PASSWORD') ?: '';
     
     // Create PHPMailer instance
     $mail = new PHPMailer;
