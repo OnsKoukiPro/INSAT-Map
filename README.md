@@ -1,6 +1,6 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OnsKoukiPro/INSAT-Map/Main/.github/assets/banner-dark.svg"><img src="https://raw.githubusercontent.com/OnsKoukiPro/INSAT-Map/Main/.github/assets/banner-light.svg" alt="INSAT Map · Find your way. Public campus explorer in Tunis." width="100%"></picture>
 
-[Explore the campus ↗](https://insat-map.vercel.app)
+[Explore the campus ↗](https://insat-map-pied.vercel.app)
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OnsKoukiPro/INSAT-Map/Main/.github/assets/stats-dark.svg"><img src="https://raw.githubusercontent.com/OnsKoukiPro/INSAT-Map/Main/.github/assets/stats-light.svg" alt="39 places · 4 categories · 22 local outlines · No account needed" width="100%"></picture>
 
@@ -8,7 +8,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OnsKoukiPro/INSAT-Map/Main/.github/assets/pipeline-dark.svg"><img src="https://raw.githubusercontent.com/OnsKoukiPro/INSAT-Map/Main/.github/assets/pipeline-light.svg" alt="Search, choose a place, locate its pin, open external directions." width="100%"></picture>
 
-<a href="https://insat-map.vercel.app"><img src=".github/assets/campus-desktop.png" alt="INSAT Map desktop: searchable campus places and an attributed OpenStreetMap background" width="100%"></a>
+<a href="https://insat-map-pied.vercel.app"><img src=".github/assets/campus-desktop.png" alt="INSAT Map desktop: searchable campus places and an attributed OpenStreetMap background" width="100%"></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OnsKoukiPro/INSAT-Map/Main/.github/assets/s2-dark.svg"><img src="https://raw.githubusercontent.com/OnsKoukiPro/INSAT-Map/Main/.github/assets/s2-light.svg" alt="02 / Open campus data · A campus, mapped." width="100%"></picture>
 

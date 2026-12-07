@@ -110,7 +110,7 @@ async function init() {
       tiles.on('tileerror', () => { tileFailed = true; status('Fond de carte indisponible. Les lieux et contours du campus restent visibles.'); });
       tiles.on('loading', () => { tileFailed = false; });
       tiles.on('load', () => { if(!tileFailed) status('Explorez le campus · Sélectionnez un lieu'); });
-      L.geoJSON(data.geometry, { interactive:false, style:feature => ({ color: feature.properties.kind === 'campus' ? '#2563eb' : '#627083', weight: feature.properties.kind === 'campus' ? 1.5 : 1, fillColor:'#dce1e7', fillOpacity:feature.properties.kind === 'campus' ? .03 : .22, dashArray:feature.properties.kind === 'campus' ? '5 5' : null }) }).addTo(map);
+      L.geoJSON(data.geometry, { interactive:false, style:feature => ({ color: feature.properties.kind === 'campus' ? '#23594c' : '#837c6b', weight: feature.properties.kind === 'campus' ? 1.5 : 1, fillColor:'#ccc8b5', fillOpacity:feature.properties.kind === 'campus' ? .03 : .22, dashArray:feature.properties.kind === 'campus' ? '5 5' : null }) }).addTo(map);
       markers = L.layerGroup().addTo(map);
       map.fitBounds(data.bounds, { padding:[30,30] });
       $('home').addEventListener('click', () => map.fitBounds(data.bounds, { padding:[30,30] }));
@@ -120,7 +120,7 @@ async function init() {
         navigator.geolocation.getCurrentPosition(position => {
           const point = [position.coords.latitude, position.coords.longitude];
           if(userMarker) map.removeLayer(userMarker);
-          userMarker = L.circleMarker(point, { radius:7, color:'#fff', weight:2, fillColor:'#238636', fillOpacity:1 }).addTo(map).bindTooltip('Votre position');
+          userMarker = L.circleMarker(point, { radius:7, color:'#fff', weight:2, fillColor:'#23594c', fillOpacity:1 }).addTo(map).bindTooltip('Votre position');
           map.setView(point, 17); status('Position affichée pour cette session.');
         }, () => status('Position indisponible ou accès refusé. Vous pouvez explorer la carte librement.'), { timeout:10000, maximumAge:60000 });
       });

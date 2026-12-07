@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f7f8fa">
+  <meta name="theme-color" content="#f3f0e7">
   <meta name="description" content="Explorez le campus INSAT à Tunis : départements, amphithéâtres, clubs et services sur une carte publique interactive.">
   <title>INSAT Map · Explorez le campus</title>
   <link rel="icon" href="/logo-insat.png">
@@ -14,13 +14,13 @@
 </head>
 <body>
   <header class="topbar">
-    <a class="brand" href="/" aria-label="INSAT Map, accueil"><img src="/logo-insat.png" alt="" width="36" height="36"><span>INSAT<span class="brand-light"> / Map</span></span></a>
+    <a class="brand" href="/" aria-label="INSAT Map, accueil"><img src="/logo-insat.png" alt="" width="36" height="36"><span>INSAT<span class="brand-light"> explorer</span></span></a>
     <span class="location">Centre urbain nord <span>·</span> Tunis</span>
-    <a class="source-link" href="https://github.com/OnsKoukiPro/INSAT-Map" target="_blank" rel="noopener noreferrer">Code source <span aria-hidden="true">↗</span></a>
+    <a class="source-link" href="https://github.com/OnsKoukiPro/INSAT-Map" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
   </header>
   <main>
     <aside class="sidebar" aria-label="Explorer les lieux">
-      <div class="intro"><p class="eyebrow">LE CAMPUS, À PORTÉE DE MAIN</p><h1>Trouvez votre<br> <span>prochain arrêt.</span></h1><p>Départements, clubs, services.<br>Un lieu à chercher, un campus à découvrir.</p></div>
+      <div class="intro"><p class="eyebrow">VOTRE PETIT GUIDE DU CAMPUS</p><h1>Les bons endroits.<br> <span>Votre chemin.</span></h1><p>Un amphi à trouver. Un club à rejoindre.<br>Tout commence par un endroit.</p></div>
       <label class="search"><span class="sr-only">Rechercher un lieu</span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><input id="search" type="search" placeholder="Un amphi, un club, un service…" autocomplete="off"></label>
       <div id="filters" class="filters" aria-label="Catégories"></div>
       <div class="results-heading"><span id="result-count" role="status" aria-live="polite">Chargement des lieux…</span><button id="reset" type="button">Tout afficher</button></div>
@@ -29,7 +29,7 @@
     </aside>
     <section class="map-shell" aria-label="Carte interactive du campus">
       <div id="map" aria-label="Carte INSAT" tabindex="0"></div>
-      <div class="map-tools"><button id="home" type="button" title="Recentrer sur le campus">Vue campus</button><button id="locate" type="button">Me situer</button></div>
+      <div class="map-caption" aria-hidden="true"><span>EXPLORER / TUNIS</span><strong>La vie commence<br>sur le campus.</strong></div><div class="map-tools"><button id="home" type="button" title="Recentrer sur le campus">Vue campus</button><button id="locate" type="button">Me situer</button></div>
       <p id="map-status" class="map-status" role="status" aria-live="polite">Chargement de la carte…</p>
       <article id="detail" class="detail" hidden aria-label="Lieu sélectionné"></article>
       <noscript><p class="noscript">Activez JavaScript pour explorer la carte, ou <a href="https://www.openstreetmap.org/?mlat=36.84297&amp;mlon=10.19757#map=18/36.84297/10.19757">ouvrez INSAT sur OpenStreetMap</a>.</p></noscript>
